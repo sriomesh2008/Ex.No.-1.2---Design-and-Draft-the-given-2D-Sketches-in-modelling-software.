@@ -10,33 +10,39 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
+ 1. Study the given engineering drawing and identify the front view, top view, side view and isometric view.
+
+2. Draw the horizontal and vertical centre lines to locate the centre of the component.
+
+3. Draw the concentric circles at the centre using the given diameter dimensions.
+
+4. Draw the six outer circular portions using the specified radii (R20, R21 and R40).
+
+5. Draw six circular holes at the respective positions using the given diameter (Ø30).
+
+6. Connect the outer circular portions using straight lines and tangent arcs to form the required outer profile.
+
+7. Draw the inner circular slots and rectangular cut-outs around the central hub according to the given dimensions.
+
+8. Trim the unwanted lines and complete the 2D profile.
+
+9. Give the component a thickness of 20 mm using the extrusion command.
+
+10. Apply the required cuts and holes to obtain the final component.
+
+11. Generate the isometric view and check the overall dimensions:
+- Length: 178.14 mm
+- Height: 162 mm
+- Thickness: 20 mm
+12. Finally, add the required dimensions, centre lines and hidden lines to complete the engineering drawing.
  
  
  ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- 
+<img width="1495" height="1052" alt="WhatsApp Image 2026-12-02 at 10 23 57 AM" src="https://github.com/user-attachments/assets/c1c7f494-8fe9-4877-bb3e-52ff662e6448" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
